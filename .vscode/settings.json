@@ -1,0 +1,14 @@
+{
+    "chat.mcp.serverSampling": {
+        "playwrightMyWorkspace/.vscode/mcp.json: microsoft/playwright-mcp": {
+            "allowedModels": [
+                "copilot/auto",
+                "agent-host-copilotcli:auto",
+                "agent-host-claude:@provider=anthropic:fable",
+                "agent-host-claude:@provider=anthropic:haiku",
+                "agent-host-claude:@provider=anthropic:opus",
+                "agent-host-claude:@provider=anthropic:sonnet"
+            ]
+        }
+    }
+}

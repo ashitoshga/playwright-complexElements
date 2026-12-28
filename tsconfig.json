@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+     "noEmit": true,
+    "moduleResolution": "NodeNext",
+    "types": ["node"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+        /* Strict Type-Checking Options */
+    "noImplicitAny": true,                    /* Throws an error on expressions with an implied 'any' type */
+    "strictNullChecks": true,                 /* Ensures 'null' and 'undefined' are handled explicitly */
+    "strictFunctionTypes": true,              /* Ensures function arguments are checked strictly */
+    
+    /* Additional Framework Protections */
+    "noUnusedLocals": true,                   /* Flags declared variables that are never read or used */
+    "noUnusedParameters": false,               /* Flags function parameters that are never used */
+    "noImplicitReturns": false                 /* Ensures all code paths in a function return a value */
+  },
+  "include": ["tests/**/*.ts", "playwright.config.ts"]
+}
